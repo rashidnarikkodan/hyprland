@@ -18,6 +18,7 @@ end
 -- ── Web Applications ──────────────────────────────────────────
 local webapps = {
     ["E"]         = "https://mail.google.com",
+    ["N"]         = "https://notepad.js.org",
     ["C"]         = "https://chatgpt.com",
     ["P"]         = "https://student.brototype.com",
     ["R"]         = "https://grok.com",
